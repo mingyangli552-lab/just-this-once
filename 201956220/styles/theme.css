@@ -1,0 +1,26 @@
+:root { --navy:#18263b;--slate:#40546e;--muted:#8fa3bb;--ivory:#f4ede4;--pink:#d982a0;--blue:#92b8e5;--brown:#72534b;--amber:#e5c39d;--cream:#fff8ec;--ink:var(--navy);--paper:var(--ivory);--accent:#d9be99;--ui:Arial,'Microsoft YaHei',sans-serif;--serif:Georgia,'Times New Roman',serif;--bar:66px }
+* { box-sizing:border-box }
+html,body { margin:0;min-height:100%;background:var(--navy);color:var(--ivory);font-family:var(--ui) }
+body.warm { --ink:var(--brown);--paper:var(--cream);--accent:var(--amber) }
+button,a { -webkit-tap-highlight-color:transparent }
+button { font:inherit;cursor:pointer }
+button:disabled { cursor:default }
+button:focus-visible,a:focus-visible { outline:3px solid var(--amber);outline-offset:6px }
+button[hidden],[hidden] { display:none!important }
+h1,h2,p { margin-top:0 }
+h1:focus { outline:none }
+button { border:0 }
+a { color:inherit }
+.button { display:inline-flex;align-items:center;justify-content:center;gap:30px;min-height:52px;padding:16px 27px;border-radius:7px;background:var(--ivory);color:var(--navy);box-shadow:0 7px 26px #101a2c22;font-size:14px;font-weight:600;transition:transform .2s,background .2s,box-shadow .2s }
+.button:hover { transform:translateY(-3px);background:#fff8ec;box-shadow:0 10px 32px #101a2c44 }
+.button.secondary { background:transparent;color:inherit;border:1px solid #c6cdd367;box-shadow:none }
+.button.secondary:hover { background:#ffffff12 }
+.eyebrow { font-size:11px;letter-spacing:.19em;line-height:1.7;font-weight:600;text-transform:uppercase;color:inherit }
+.quiet { background:transparent;color:var(--ivory);font-size:12px;padding:10px }
+.actions { display:flex;flex-wrap:wrap;gap:15px;justify-content:center;margin-top:36px }
+dialog { width:min(510px,calc(100% - 32px));border:1px solid #fff7;border-radius:12px;padding:38px;background:var(--paper);color:var(--ink);box-shadow:0 20px 100px #080f2880 }
+dialog::backdrop { background:#0f1d37a3;backdrop-filter:blur(6px) }
+dialog h2 { font-family:var(--serif);font-size:32px;font-weight:400;margin:15px 0 }
+dialog p { line-height:1.8;color:var(--slate);overflow-wrap:anywhere }
+dialog .button { background:var(--navy);color:var(--ivory) }
+dialog .secondary { background:transparent;color:var(--navy);border-color:var(--muted) }

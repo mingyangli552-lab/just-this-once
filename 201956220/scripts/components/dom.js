@@ -1,0 +1,4 @@
+import {playback} from '../history.js';
+export function el(tag,className,text){const node=document.createElement(tag);if(className)node.className=className;if(text!==undefined)node.textContent=text;return node;}
+export function button(text,callback,className='button'){const b=el('button',className,text);b.type='button';b.addEventListener('click',callback);return b;}
+export function wait(ms,signal){if(playback.restoring)return Promise.resolve(!signal?.aborted);playback.pending++;return new Promise(resolve=>{if(signal?.aborted)return resolve(false);const done=(value)=>{clearTimeout(timer);signal?.removeEventListener('abort',abort);resolve(value);};const abort=()=>done(false);const timer=setTimeout(()=>done(true),ms);signal?.addEventListener('abort',abort,{once:true});}).finally(()=>playback.pending--);}

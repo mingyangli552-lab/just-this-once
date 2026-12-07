@@ -1,0 +1,61 @@
+@keyframes reveal { from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)} }
+@keyframes pulse { 0%,100%{box-shadow:0 0 5px 2px #fff7dd80,0 0 16px 6px #ffe0a64d,inset 0 0 8px #fff6d454;opacity:.85}50%{box-shadow:0 0 9px 3px #fff7ddb3,0 0 26px 12px #ffe0a659,inset 0 0 12px #fff6d480;opacity:1} }
+@keyframes float { 0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)} }
+@keyframes popLeft { from{opacity:0;transform:translate(-75px,40px) scale(.85)}to{opacity:1;transform:none} }
+@keyframes popRight { from{opacity:0;transform:translate(75px,40px) scale(.85)}to{opacity:1;transform:none} }
+@keyframes dot { 50%{opacity:.25;transform:translateY(-3px)} }
+@keyframes unwind { from{transform:rotate(60deg) scale(.8);opacity:0}to{transform:rotate(-30deg) scale(1);opacity:.25} }
+@keyframes paperReveal { from{opacity:0;transform:translateY(40px) rotate(2deg)}to{opacity:1;transform:translateY(0) rotate(-2deg)} }
+#stage.fading { opacity:0 }
+.cover-copy>* { animation:reveal 1s both }
+.cover-copy h1 { animation-delay:.15s }
+.cover-themes { animation-delay:.3s }
+.start-button { animation-delay:.45s }
+.hotspot-ring { animation:pulse 2.5s infinite }
+.phone,.notification,.message,.speech,.center-copy,dialog[open] { animation:reveal .55s both }
+.actor.emotional { animation:popLeft .7s both }
+.actor.rational { animation:popRight .7s .15s both }
+.character { animation:float 3.8s ease-in-out infinite }
+.rational .character { animation-delay:-1.9s }
+.typing i { animation:dot 1s infinite }
+.typing i:nth-child(2) { animation-delay:.15s }
+.typing i:nth-child(3) { animation-delay:.3s }
+.inner-world { transition:opacity .35s }
+.inner-world.leaving { opacity:0 }
+.rewind-art { animation:unwind 2s ease-out both }
+.result-paper { animation:paperReveal 1.1s both }
+.result-mark { animation:reveal .7s .65s both }
+@media(prefers-reduced-motion:reduce) {
+  *,*:before,*:after { animation:none!important;transition:none!important;scroll-behavior:auto!important }
+}
+.opening-scene .backdrop { transition:background-position .9s ease,transform .7s ease }
+.opening-scene.object-focused .backdrop { transform:scale(1.055) }
+.calendar-photo { position:absolute;left:calc(56% - 64px);top:29%;width:128px;border:7px solid #fff8ec;box-shadow:4px 8px 14px #18263b66;transform:rotate(7deg);pointer-events:none }
+.opening-calendar .hotspot { left:56%!important;top:40%!important }
+.opening-photo-preview { display:block;width:160px;margin:12px auto;transform:rotate(-3deg);border:7px solid #fff8ec }
+.opening-intro { font-size:16px!important }
+.scene-cover .backdrop { animation:opening-approach 12s ease-out both }
+@keyframes opening-approach { from{transform:scale(1)}to{transform:scale(1.035)} }
+@media(max-width:520px) {
+  .calendar-photo { left:calc(50% - 64px);top:29% }
+  .opening-calendar .hotspot { left:50%!important }
+  .opening-classroom .backdrop { background-position:30% center }
+}
+@media(prefers-reduced-motion:reduce) {
+  .scene-cover .backdrop { animation:none }
+  .opening-scene .backdrop { transition:none }
+}
+.scene-cover .backdrop { background-size:contain;background-repeat:no-repeat;background-color:#07549f;background-position:right center }
+.opening-classroom .backdrop { background-position:center }
+.calendar-photo:after { content:"" }
+.opening-photo-preview { max-height:190px;object-fit:cover }
+.opening-calendar .calendar-photo { outline:1px solid #8b8175 }
+.opening-calendar .scene-shade { background:linear-gradient(#18263b33,#e5c39d22,#18263b55) }
+#info-dialog #info-title { font-size:22px;line-height:1.35;margin:15px 0 }
+#info-dialog #info-copy { font-size:20px;line-height:1.7;white-space:pre-line;margin:18px 0 25px }
+#info-dialog { width:min(620px,90vw) }
+.opening-calendar .hotspot { left:var(--x)!important;top:var(--y)!important }
+@media(max-width:520px) {
+  #info-dialog #info-title { font-size:19px }
+  #info-dialog #info-copy { font-size:18px }
+}

@@ -1,0 +1,27 @@
+.conflict-three .bubble { font-size:14px;line-height:1.6 }
+.conflict-three .scene-heading h1 { max-width:600px;font-size:clamp(23px,3vw,38px) }
+.conflict-three .speech { min-height:190px;font-size:15px }
+.conflict-three .character { animation-duration:7s!important }
+.conflict-three .closer .actor { translate:0!important }
+.conflict-three .inner-world { background:#18263be8 }
+.conflict-three .silent .character { animation:none!important }
+.conflict-three .silent .speech { opacity:0;transition:opacity 1.1s }
+.conflict-three .inner-world.leaving { transition:opacity .8s }
+.guilt-phone { position:absolute;top:20%;left:calc(50% - 135px);width:270px;min-height:260px;padding:35px 20px;border:10px solid #40546e;border-radius:26px;background:#dfdfdc;box-shadow:0 14px 35px #18263b66;transition:transform 1.5s,left 1.5s,top 1.5s;transform-origin:center }
+.guilt-phone .bubble { font-size:16px;color:#40546e;background:white }
+.phone-down .guilt-phone { transform:scale(.5) rotate(12deg);left:65%;top:32% }
+.conflict-three .c2-narration { margin-top:430px }
+.conflict-three .backdrop { transition:transform 1.5s }
+.phone-down .backdrop { transform:scale(1.045) }
+@media(max-width:760px) {
+  .conflict-three .phone { height:calc(100svh - 265px);min-height:390px }
+  .conflict-three .cast { gap:12px }
+  .conflict-three .speech { font-size:13px;min-height:250px }
+  .guilt-phone { top:23%;width:220px;left:calc(50% - 110px) }
+  .phone-down .guilt-phone { left:50%;top:23% }
+  .conflict-three .c2-narration { margin-top:390px }
+}
+@media(prefers-reduced-motion:reduce) {
+  .conflict-three * { animation:none!important;transition:none!important }
+}
+.conflict-three .phone.leaving { opacity:0;transform:translateY(40px);transition:opacity .5s,transform .5s }

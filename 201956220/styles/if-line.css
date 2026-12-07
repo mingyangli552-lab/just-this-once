@@ -1,0 +1,35 @@
+.if-line .scene-shade { background:linear-gradient(#72534b22,#e5c39d22 65%,#72534b66) }
+.if-line .bubble { font-size:14px;line-height:1.65 }
+.if-line .phone { height:min(650px,calc(100svh - 150px)) }
+.if-line .phone .chat-date { padding:10px }
+.if-line .phone-controls .button,.if-narration .button { background:#72534b;color:#fff8ec }
+.if-line .outgoing .bubble { background:#e4d5b2 }
+.if-narration { position:relative;z-index:3;width:min(650px,88%);margin:clamp(320px,53vh,550px) auto 35px;padding:28px 32px;background:#fff8ecf5;border-radius:14px;color:#72534b;box-shadow:0 12px 40px #72534b33 }
+.if-narration p { font-size:21px;line-height:1.7 }
+.if-snacks { position:absolute;left:calc(50% - 185px);top:16%;width:370px;max-width:85%;filter:drop-shadow(0 12px 14px #72534b55);animation:reveal .7s }
+.gift-hotspot { left:54%;top:57% }
+.gift-label { position:absolute;top:60px;white-space:nowrap;left:50%;transform:translateX(-50%);background:#72534b;color:#fff8ec;padding:10px 15px;border-radius:25px;font-size:13px }
+.bag-opened .backdrop { filter:blur(2px) }
+.if-line .notification.desk-phone-notification { position:relative;display:flex;margin:100px auto 70px;top:auto;right:auto;width:235px;min-height:260px;padding:30px 20px;border:8px solid #40546e;border-radius:28px;background:#72534b;color:#fff8ec;transform:rotate(6deg) }
+.if-line .desk-phone-notification small { color:#e5c39d }
+.if-line .scene-rewind { background:#72534b }
+.if-line.scene-reflection h1 { animation:if-reflect 2s both }
+.if-small-bag { position:absolute;right:10%;top:15%;width:110px;height:120px;background:#c5a177;transform:rotate(-4deg);box-shadow:5px 8px #72534b33 }
+.if-small-bag:before { content:'';position:absolute;width:55px;height:35px;border:6px solid #94704d;border-bottom:none;border-radius:40px 40px 0 0;top:-30px;left:22px }
+.revision-hotspot { left:42%;top:65% }
+.revision-open .backdrop { transform:scale(1.045);transition:transform 1.4s }
+.revision-open .revision-hotspot { opacity:0;pointer-events:none }
+.if-line .phone.leaving { opacity:0;transform:translateY(25px);transition:opacity .5s,transform .5s }
+.scene-question { background:#18263b }
+.scene-question h1 { font-size:clamp(25px,3.2vw,42px) }
+@keyframes if-reflect { from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none} }
+@media(max-width:760px) {
+  .if-line .phone { height:calc(100svh - 250px);min-height:390px }
+  .if-narration { margin-top:390px;padding:23px }
+  .if-narration p { font-size:18px }
+  .if-snacks { width:290px;left:calc(50% - 145px);top:20% }
+  .if-line .notification { max-width:85% }
+}
+@media(prefers-reduced-motion:reduce) {
+  .if-line * { animation:none!important;transition:none!important }
+}

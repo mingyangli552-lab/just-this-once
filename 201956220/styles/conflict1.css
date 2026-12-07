@@ -1,0 +1,73 @@
+.message-timestamp { text-align:center;color:#88929c;font-size:10px;padding:6px 0 17px }
+.conflict-one .bubble { font-size:14px;line-height:1.65 }
+.conflict-one .phone .chat-date { padding:10px 0 }
+.conflict-one .phone { height:min(650px,calc(100svh - 150px)) }
+.conflict-one .desk-phone-notification { width:215px;height:315px;right:14%;top:29%;border:7px solid #293c50;background:linear-gradient(150deg,#536e86,#22394e);border-radius:27px;color:#fff4de;transform:rotate(7deg);display:flex;flex-wrap:wrap;align-content:center;box-shadow:12px 20px 20px #13263d66 }
+.desk-phone-notification small { color:#d3dddf }
+.desk-phone-notification strong { line-height:1.6 }
+.desk-phone-notification:before { content:'';position:absolute;top:10px;left:40%;width:20%;height:5px;background:#172638;border-radius:5px }
+.phone-home-indicator { position:absolute;width:65px;height:4px;border-radius:3px;background:#d5dfdf;bottom:12px;left:calc(50% - 32px) }
+.paused-chat { position:absolute;width:300px;left:calc(50% - 150px);top:27%;z-index:-1;opacity:.4 }
+.paused-chat .bubble { margin-bottom:20px }
+.conflict-one .light-debate { background:#122039d9 }
+.light-debate .speech { font-size:15px;min-height:150px }
+.light-debate .cast { transition:gap .4s;gap:65px }
+.light-debate .actor { transition:translate .4s }
+.light-debate .closer .emotional { translate:15px 0 }
+.light-debate .closer .rational { translate:-15px 0 }
+.awaiting-choice .character { animation-play-state:paused }
+.awaiting-choice .speech { opacity:.45 }
+.awaiting-choice .inner-heading h1 { color:#e5c39d }
+.character.adjust-glasses { animation:adjust-glasses .65s ease,float 3.8s .65s ease-in-out infinite }
+.character.wave { animation:wave .55s ease,float 3.8s .55s ease-in-out infinite }
+.character.sigh { animation:sigh .8s ease,float 4.2s .8s ease-in-out infinite }
+.evening .scene-shade { background:linear-gradient(#14283a99,#243e5366 55%,#122033b3) }
+.solo-panel { position:relative;min-height:calc(100svh - 109px);display:flex;flex-direction:column;align-items:flex-end;justify-content:flex-end;padding:145px 7% 30px;transition:opacity .35s }
+.solo-panel.leaving { opacity:0 }
+.solo-actor { width:min(470px,100%) }
+.solo-actor .speech { opacity:1;font-size:17px;min-height:100px }
+.solo-actor .character { width:180px;height:210px }
+.solo-controls { width:min(470px,100%);text-align:center;margin-top:12px }
+.scene-date .scene-shade,.scene-conversation .scene-shade { background:linear-gradient(#4a32331a,transparent 70%,#39273570) }
+.date-camera { position:absolute;right:12%;bottom:10%;width:100px;padding:15px 0;background:transparent }
+.date-camera>svg { width:100%;filter:drop-shadow(0 8px 4px #34252d55) }
+.date-camera .hotspot-ring { position:absolute;left:26%;top:26%;z-index:1 }
+.photo-flash:after { content:'';position:absolute;inset:0;background:#fff7e7;pointer-events:none;animation:camera-flash .6s both;z-index:4 }
+.date-photo { position:relative;margin:120px auto 40px;padding:15px 15px 20px;max-width:360px;width:80%;background:#fff4e3;box-shadow:0 20px 60px #30213280;transform:rotate(-3deg);text-align:center;animation:reveal .5s }
+.date-photo img { width:100%;display:block;margin-bottom:20px }
+.date-photo .button { background:#72534b;color:#fff8ec }
+.conversation-panel { position:relative;width:min(650px,90%);margin:clamp(220px,45vh,460px) auto 40px;background:#f4ede4f5;color:#72534b;padding:28px 35px;border-radius:12px;box-shadow:0 10px 60px #30213260 }
+.conversation-panel p { font:24px/1.6 Georgia,serif;margin:14px 0 24px }
+.conversation-panel .button { background:#72534b;color:#fff8ec }
+.unfinished-paper { position:relative;margin:155px auto 40px;width:min(540px,85%);padding:35px;background:#eeeadc;color:#40546e;box-shadow:0 14px 55px #13223366;transform:rotate(-1deg) }
+.unfinished-paper h2 { font:22px/1.6 Georgia,serif;margin-top:20px }
+.study-time { text-align:right;letter-spacing:.12em;font-size:14px;margin-bottom:20px }
+.attempts { min-height:130px }
+.attempts p { font:italic 24px/1.5 Georgia,serif;animation:reveal .5s }
+.crossed-answer { text-decoration:line-through;text-decoration-color:#ae737b;text-decoration-thickness:2px;opacity:.65 }
+.distraction-reflection { font-size:15px;line-height:1.7;margin-top:25px }
+.unfinished-paper .button { background:#40546e;color:#f4ede4 }
+@keyframes adjust-glasses { 40%{transform:translateY(-7px) rotate(-5deg)}70%{transform:translateY(-3px) rotate(2deg)} }
+@keyframes wave { 25%{transform:rotate(-8deg)}65%{transform:rotate(7deg) translateY(-10px)} }
+@keyframes sigh { 40%{transform:translateY(9px) rotate(5deg)} }
+@keyframes camera-flash { 0%{opacity:.9}100%{opacity:0} }
+@keyframes steam { 0%{opacity:0;transform:translateY(20px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-40px)} }
+@media(max-width:760px) {
+  .conflict-one .phone { height:calc(100svh - 245px);min-height:375px;margin-top:15px }
+  .conflict-one .desk-phone-notification { position:relative;right:auto;top:auto;margin:55px auto 100px }
+  .light-debate .cast { gap:15px }
+  .light-debate .speech { font-size:13px;min-height:205px;padding:15px 12px }
+  .light-debate .closer .emotional { translate:3px 0 }
+  .light-debate .closer .rational { translate:-3px 0 }
+  .light-debate .inner-controls .button { padding:14px 17px;font-size:12px }
+  .solo-panel { padding:170px 7% 30px;align-items:center;min-height:calc(100svh - 101px) }
+  .solo-actor .speech { font-size:16px }
+  .unfinished-paper { margin-top:140px;padding:25px }
+  .conversation-panel { padding:25px }
+  .conversation-panel p { font-size:21px }
+  .date-photo { margin-top:145px }
+}
+@media(prefers-reduced-motion:reduce) {
+  .conflict-one *,.conflict-one:after { animation:none!important;transition:none!important }
+  .photo-flash:after { display:none }
+}

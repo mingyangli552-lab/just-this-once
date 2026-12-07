@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#18263B">
+  <meta name="description" content="Just This Once — a first-person interactive digital story.">
+  <title>Just This Once</title>
+  <link rel="stylesheet" href="styles/theme.css"><link rel="stylesheet" href="styles/layout.css"><link rel="stylesheet" href="styles/animations.css">
+  <link rel="stylesheet" href="styles/conflict1.css">
+<link rel="stylesheet" href="styles/conflict2.css">
+<link rel="stylesheet" href="styles/conflict3.css">
+<link rel="stylesheet" href="styles/if-line.css">
+<link rel="stylesheet" href="styles/history.css">
+<link rel="stylesheet" href="styles/visual-depth.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar"><button id="story-back" class="story-back" type="button" hidden aria-label="Back to previous story step"><span aria-hidden="true">←</span> Back</button><a class="brand" href="./index.html" aria-label="Just This Once home">jto<span> / </span></a><span id="chapter-label">AN INTERACTIVE STORY</span><button id="restart" class="quiet" hidden>Restart ↺</button></header>
+    <main id="stage" aria-label="Interactive story"></main>
+    <footer class="bottom-bar" aria-hidden="true"></footer>
+  </div>
+  <dialog id="info-dialog" aria-labelledby="info-title"><h2 id="info-title"></h2><p id="info-copy"></p><button class="button" id="close-info">Continue <span>→</span></button></dialog>
+  <dialog id="restart-dialog" aria-labelledby="restart-title"><span class="eyebrow">START AGAIN</span><h2 id="restart-title">Return to the beginning?</h2><p>Your two choices will be cleared.</p><div class="actions"><button id="cancel-restart" class="button secondary">Keep reading</button><button id="confirm-restart" class="button">Restart Story</button></div></dialog>
+  <script type="module" src="scripts/app.js"></script>
+</body>
+</html>
