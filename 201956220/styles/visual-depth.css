@@ -104,9 +104,9 @@ dialog::backdrop { background:#10223e8c;backdrop-filter:blur(5px) }
   .scene-if-gift .if-narration { padding:18px 22px }
   .scene-if-gift .if-narration p { font-size:18px }
 }
-.opening-gate .backdrop.gate { background-image:url('../assets/images/opening-gate-depth.svg')!important }
-.opening-building .backdrop.building { background-image:url('../assets/images/opening-building-depth.svg')!important }
-.opening-classroom .backdrop.classroom { background-image:url('../assets/images/opening-classroom-depth.svg')!important }
+.opening-gate .backdrop.gate { background-image:url('../assets/images/opening-gate-depth.png')!important }
+.opening-building .backdrop.building { background-image:url('../assets/images/opening-building-depth.png')!important }
+.opening-classroom .backdrop.classroom { background-image:url('../assets/images/classroom-mobile.png')!important }
 .opening-calendar .calendar-couple-photo { padding:7px;border:5px solid #b39a78;border-top-color:#d5c3a3;border-left-color:#cbb898;border-radius:2px;aspect-ratio:1/1.08;background:#ede3cf;transform:translate(-50%,-50%) rotate(3deg);box-shadow:4px 5px 0 #85765e,7px 13px 10px #26364744 }
 .opening-calendar .calendar-couple-photo::before { content:'';position:absolute;z-index:-1;right:-16px;bottom:-5px;width:18px;height:65%;background:#95856c;clip-path:polygon(0 0,100% 100%,0 100%) }
 .opening-calendar .calendar-couple-photo img { object-fit:contain;background:#f5eddd }

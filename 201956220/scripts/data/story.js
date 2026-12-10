@@ -2,14 +2,14 @@ import {ifScenes} from './if-line.js';
 import {conflict3Scenes} from './conflict3.js';
 import {conflict2Scenes} from './conflict2.js';
 import {conflict1Scenes} from './conflict1.js';
-const notebookDesk = 'assets/images/if-notebook.svg';
-const notebookDeskMobile = 'assets/images/if-notebook-mobile.svg';
+const notebookDesk = 'assets/images/if-notebook.png';
+const notebookDeskMobile = 'assets/images/if-notebook.png';
 export const assets = {
   studyDesk:notebookDesk,studyDeskMobile:notebookDeskMobile,
   ifNotebook:notebookDesk,ifNotebookMobile:notebookDeskMobile,
-  gate:'assets/images/opening-gate-depth.svg', building:'assets/images/opening-building-depth.svg',
-  classroom:'assets/images/classroom.svg', desk:notebookDesk,deskMobile:notebookDeskMobile,
-  reception:'assets/images/if-reception-open.svg',hotpot:'assets/images/hotpot-restaurant-muted.png',
+  gate:'assets/images/opening-gate-depth.png', building:'assets/images/opening-building-depth.png',
+  classroom:'assets/images/classroom.png', desk:notebookDesk,deskMobile:notebookDeskMobile,
+  reception:'assets/images/if-reception-open.png',hotpot:'assets/images/hotpot-restaurant-muted.png',
 };
 export const scenes = {
   ...conflict1Scenes,

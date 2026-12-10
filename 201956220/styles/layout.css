@@ -149,5 +149,5 @@
 }
 .hotspot:hover .hotspot-ring,.hotspot:focus-visible .hotspot-ring { transform:scale(1.14) }
 @media(max-width:520px) {
-  .backdrop.classroom { background-image:url('../assets/images/classroom-mobile.svg')!important }
+  .backdrop.classroom { background-image:url('../assets/images/classroom-mobile.png')!important }
 }
